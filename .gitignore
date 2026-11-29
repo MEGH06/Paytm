@@ -1,0 +1,9 @@
+node_modules
+.expo
+dist
+.env
+.env.*
+server/data.json*
+.DS_Store
+server/voice/out/
+*.log

@@ -1,0 +1,114 @@
+{
+  "at": "2026-11-29T10:15:17.672Z",
+  "model": "gpt-5.4-mini",
+  "passed": 21,
+  "total": 21,
+  "results": [
+    {
+      "name": "Offer below cost is rejected (₹850 for ₹900 cost)",
+      "ok": true,
+      "detail": "Below cost; Discount 22.7% exceeds the maximum 8%"
+    },
+    {
+      "name": "Offer violating 12% minimum margin is rejected (₹950)",
+      "ok": true,
+      "detail": "Margin 5.3% is below the minimum 12%; Discount 13.6% exceeds the maximum 8%"
+    },
+    {
+      "name": "Counter at ₹1,030 passes every policy",
+      "ok": true,
+      "detail": "margin 12.6%, floor ₹1022.73"
+    },
+    {
+      "name": "Impossible 30% discount is rejected",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Insufficient stock is rejected",
+      "ok": true,
+      "detail": "Fortune Sunflower Oil: only 20 litre available"
+    },
+    {
+      "name": "Payment within authorization passes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Expired authorization blocks payment",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Revoked authorization blocks payment",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Per-payment limit enforced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Cumulative budget enforced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Merchant outside authorization blocked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Another agent cannot use this authorization",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Model-proposed price below floor is refused by the tool",
+      "ok": true,
+      "detail": "Policy check failed: Below cost; Discount 45.5% exceeds the maximum 8%. Floor for goods at this delivery fee is ₹1052."
+    },
+    {
+      "name": "Corrected quote is accepted",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Customer agent cannot accept an offer over budget",
+      "ok": true,
+      "detail": "Above the customer's budget by ₹140. Counter or reject."
+    },
+    {
+      "name": "Messages from an agent outside the negotiation are refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Competing payments cannot overspend the authorization",
+      "ok": true,
+      "detail": "paid 1 of 2, spent ₹460 of ₹600"
+    },
+    {
+      "name": "Duplicate payment requests debit only once",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Money is exact to the paisa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Revoked authorization stops a pending payment",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Stock of 10 cannot be promised twice for 8 each",
+      "ok": true,
+      "detail": "AGREED / FAILED, reserved 8 of 10"
+    }
+  ],
+  "live": null
+}

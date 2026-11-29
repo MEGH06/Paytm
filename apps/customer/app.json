@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Paytm (Concept)",
+    "slug": "paytm-concept-customer",
+    "scheme": "paytmconcept",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F3F4F6",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.paytmhack.concept.customer",
+      "infoPlist": {
+        "NSCameraUsageDescription": "The camera is used to scan UPI QR codes.",
+        "NSMicrophoneUsageDescription": "Speak to your Paytm Jod agent."
+      }
+    },
+    "android": {
+      "package": "com.paytmhack.concept.customer",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-font",
+      "expo-audio",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "The camera is used to scan UPI QR codes.",
+          "barcodeScannerEnabled": true
+        }
+      ]
+    ]
+  }
+}

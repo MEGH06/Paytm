@@ -1,0 +1,23 @@
+{
+  "name": "paytm-clone",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "server": "node server/index.js",
+    "customer": "npm --workspace apps/customer exec -- expo start --port 8081",
+    "merchant": "npm --workspace apps/merchant exec -- expo start --port 8082",
+    "typecheck": "npm --workspace apps/customer exec -- tsc --noEmit && npm --workspace apps/merchant exec -- tsc --noEmit",
+    "reset-data": "curl -s -X POST http://localhost:4000/reset"
+  },
+  "overrides": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native-svg": "15.16.0"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  }
+}
